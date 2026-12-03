@@ -1,10 +1,10 @@
 {
-  "stufe": 0,
-  "letzte_meldung_cm": 0,
-  "pegel_cochem_cm": 311,
-  "pegel_trier_cm": 361,
-  "erwartet_cm": 311,
-  "geprueft": "2026-11-20T13:16:08.439Z",
+  "stufe": 1,
+  "letzte_meldung_cm": 750,
+  "pegel_cochem_cm": 227,
+  "pegel_trier_cm": 810,
+  "erwartet_cm": 750,
+  "geprueft": "2026-12-03T11:59:25.825Z",
   "aktiv_seit": "2026-11-20T13:16:08.439Z",
-  "geschrieben": "2026-11-20T13:16:08.439Z"
+  "geschrieben": "2026-12-03T11:59:25.825Z"
 }
